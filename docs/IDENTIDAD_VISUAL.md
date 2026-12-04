@@ -4,7 +4,7 @@
 **Etapa del proceso:** 4. Prototipado visual
 **Concepto:** _Silicio navideño_. El rojo de la temporada se lleva a un ambiente de hardware: superficies claras como la nieve, detalles técnicos en tipografía monoespaciada y acentos dorados como luces de árbol.
 
-![Logotipo](assets/identidad/logo.svg)
+![Logotipo](../assets/identidad/logo.svg)
 
 > **Nombre de trabajo:** «Rojo Silicio». Es provisional y se puede cambiar sin afectar la paleta ni los componentes.
 
@@ -41,7 +41,7 @@ Cada número debajo de la muestra indica el contraste del texto que se lee sobre
 
 ### 3.1 Rojo Nochebuena — primario
 
-![Paleta rojo](assets/identidad/paleta-rojo.svg)
+![Paleta rojo](../assets/identidad/paleta-rojo.svg)
 
 | Paso | HEX       | Uso principal                                    |
 | ---- | --------- | ------------------------------------------------ |
@@ -61,7 +61,7 @@ Cada número debajo de la muestra indica el contraste del texto que se lee sobre
 
 El complementario natural del rojo navideño. Se usa para **éxito y compatibilidad**: «En stock», «Compatible», «Pedido confirmado».
 
-![Paleta pino](assets/identidad/paleta-pino.svg)
+![Paleta pino](../assets/identidad/paleta-pino.svg)
 
 | Paso | HEX       | Uso principal                                       |
 | ---- | --------- | --------------------------------------------------- |
@@ -77,7 +77,7 @@ El complementario natural del rojo navideño. Se usa para **éxito y compatibili
 
 Las luces del árbol. Se usa para **destacar y advertir**: «Más vendido», «Pocas unidades», presupuesto cerca del límite.
 
-![Paleta oro](assets/identidad/paleta-oro.svg)
+![Paleta oro](../assets/identidad/paleta-oro.svg)
 
 | Paso | HEX       | Uso principal                                              |
 | ---- | --------- | ---------------------------------------------------------- |
@@ -94,7 +94,7 @@ Las luces del árbol. Se usa para **destacar y advertir**: «Más vendido», «P
 
 Grises con un toque cálido para que convivan con el rojo sin verse fríos ni sucios.
 
-![Paleta nieve](assets/identidad/paleta-nieve.svg)
+![Paleta nieve](../assets/identidad/paleta-nieve.svg)
 
 | Paso | HEX       | Uso principal                                           |
 | ---- | --------- | ------------------------------------------------------- |
@@ -117,9 +117,9 @@ Grises con un toque cálido para que convivan con el rojo sin verse fríos ni su
 
 | | |
 |---|---|
-| ![Navidad clásica](assets/identidad/combo-navidad-clasica.svg) | ![Nochebuena](assets/identidad/combo-noche-buena.svg) |
-| ![Pino y oro](assets/identidad/combo-pino-y-oro.svg) | ![Nieve](assets/identidad/combo-nieve.svg) |
-| ![Carbón tech](assets/identidad/combo-carbon.svg) | ![Bastón de caramelo](assets/identidad/combo-baston.svg) |
+| ![Navidad clásica](../assets/identidad/combo-navidad-clasica.svg) | ![Nochebuena](../assets/identidad/combo-noche-buena.svg) |
+| ![Pino y oro](../assets/identidad/combo-pino-y-oro.svg) | ![Nieve](../assets/identidad/combo-nieve.svg) |
+| ![Carbón tech](../assets/identidad/combo-carbon.svg) | ![Bastón de caramelo](../assets/identidad/combo-baston.svg) |
 
 | Combinación            | Fondo     | Texto     | Acento    | Contraste texto | Dónde usarla                                     |
 | ---------------------- | --------- | --------- | --------- | --------------- | ------------------------------------------------ |
@@ -202,7 +202,7 @@ El rojo de marca y el rojo de error son el mismo color de familia. Para que un e
 
 ## 6. Aplicación en componentes
 
-![Tarjetas de producto](assets/identidad/ui-tarjeta.svg)
+![Tarjetas de producto](../assets/identidad/ui-tarjeta.svg)
 
 | Componente                  | Reposo                         | Hover                        | Presionado / activo   | Deshabilitado               |
 | --------------------------- | ------------------------------ | ---------------------------- | --------------------- | --------------------------- |

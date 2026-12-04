@@ -62,10 +62,16 @@ Los datos del catálogo viven en `data/*.json` (solo lectura). Lo que genera la 
 | [IDENTIDAD_VISUAL](docs/IDENTIDAD_VISUAL.md) y [PROTOTIPADO_VISUAL](docs/PROTOTIPADO_VISUAL.md) | Colores, componentes y pantallas |
 | [PLAN_IMPLEMENTACION](docs/PLAN_IMPLEMENTACION.md) y [PROCESO](docs/PROCESO.md) | Fases de construcción y proceso seguido |
 | [PROMPTS](docs/PROMPTS.md) | Registro de solicitudes a la IA |
+| [CONTRIBUIR](docs/CONTRIBUIR.md) y [GUIA_DESARROLLO](docs/GUIA_DESARROLLO.md) | Entorno, reglas y recetas para cambiar el código |
+| [DATOS](docs/DATOS.md), [PRUEBAS](docs/PRUEBAS.md) y [OPERACION](docs/OPERACION.md) | Contrato de datos, estrategia de pruebas y manual de publicación |
+| [REFERENCIA](docs/REFERENCIA.md) | Qué hace cada módulo: casos de uso, dominio, vistas y componentes |
+| [ESTADO](docs/ESTADO.md) | Qué está hecho, verificado y pendiente; decisiones abiertas |
+
+Empieza por el [índice y glosario de la documentación](docs/README.md).
 
 ## Publicación
 
-Es un sitio estático: basta publicar la raíz del proyecto (`index.html`, `src/`, `css/`, `data/`, `vendor/`, `assets/`). El router usa hash, así que no necesita reglas de reescritura. El flujo [.github/workflows/pages.yml](.github/workflows/pages.yml) publica en GitHub Pages al subir cambios a `main`, una vez activado Pages con la fuente «GitHub Actions» en la configuración del repositorio.
+Es un sitio estático: basta publicar la raíz del proyecto (`index.html`, `src/`, `css/`, `data/`, `vendor/`, `assets/`). El router usa hash, así que no necesita reglas de reescritura. El flujo [.github/workflows/pages.yml](.github/workflows/pages.yml) corre las pruebas y publica en GitHub Pages al subir cambios a `main` (Pages usa la fuente «GitHub Actions»). Sitio: https://rfmdevelop.github.io/rojo-silicio/
 
 ## Navegadores
 

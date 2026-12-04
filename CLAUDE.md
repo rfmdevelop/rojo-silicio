@@ -36,7 +36,7 @@ src/shared/ main.js theme-init.js
 css/  data/  vendor/  assets/  prototipo/  tests/
 ```
 
-Documentos: docs/PLAN_IMPLEMENTACION.md, docs/IDENTIDAD_VISUAL.md, docs/MODELADO_DATOS.md, docs/PROTOTIPADO_VISUAL.md, docs/PROCESO.md, docs/PROMPTS.md (registro de prompts).
+Documentos (índice y glosario en docs/README.md; guías en docs/CONTRIBUIR.md, docs/GUIA_DESARROLLO.md, docs/REFERENCIA.md, docs/DATOS.md, docs/PRUEBAS.md y docs/OPERACION.md; estado en docs/ESTADO.md): docs/PLAN_IMPLEMENTACION.md, docs/IDENTIDAD_VISUAL.md, docs/MODELADO_DATOS.md, docs/PROTOTIPADO_VISUAL.md, docs/PROCESO.md, docs/PROMPTS.md (registro de prompts).
 
 ## Comandos
 
