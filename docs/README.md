@@ -8,6 +8,7 @@ Punto de entrada a la documentación. Si es tu primer día, sigue el orden de la
 | ----------- | ------------------ |
 | **Entender qué hace la app** | [README de la raíz](../README.md) → [REQUERIMIENTOS](REQUERIMIENTOS.md) (§1 a §4) |
 | **Entender cómo está construida** | [ARQUITECTURA](ARQUITECTURA.md) §1 a §6 → este glosario |
+| **Instalar lo necesario y levantar el proyecto en local** | [CONTRIBUIR](CONTRIBUIR.md) §1 (requisitos del equipo) |
 | **Empezar a trabajar en el código** | [CONTRIBUIR](CONTRIBUIR.md) → [GUIA_DESARROLLO](GUIA_DESARROLLO.md) → [REFERENCIA](REFERENCIA.md) |
 | **Saber en qué punto está el proyecto** | [ESTADO](ESTADO.md) |
 | **Escribir o entender las pruebas** | [PRUEBAS](PRUEBAS.md) |

@@ -15,13 +15,20 @@ Proyecto de un diplomado: **todo el código fue generado con IA** y el registro 
 
 ## Cómo ejecutarla
 
+**Antes de empezar** instala [Git](https://git-scm.com/) y [Node.js](https://nodejs.org/) 22 o superior (incluye `npm` y `npx`), y usa un navegador actual. No hace falta base de datos, Docker ni variables de entorno. Detalle completo en [docs/CONTRIBUIR.md](docs/CONTRIBUIR.md#1-requisitos-del-equipo-y-puesta-en-marcha).
+
+```bash
+git clone git@github.com:rfmdevelop/rojo-silicio.git   # o con HTTPS: https://github.com/rfmdevelop/rojo-silicio.git
+cd rojo-silicio
+```
+
 Necesita un servidor estático; no funciona abriendo `index.html` con `file://` porque lee los datos con `fetch`.
 
 ```bash
-npx serve .
+npm start
 ```
 
-Luego abre la dirección que muestre (por defecto `http://localhost:3000`). Cualquier otro servidor estático sirve, por ejemplo Live Server de VS Code o `python3 -m http.server`.
+`npm start` es un atajo de `npx serve .` (está en `package.json`); no necesita `npm install`. Luego abre la dirección que muestre (por defecto `http://localhost:3000`). Cualquier otro servidor estático sirve, por ejemplo Live Server de VS Code o `python3 -m http.server`.
 
 La aplicación no tiene dependencias de ejecución. Los únicos paquetes de npm son de desarrollo (pruebas y lint):
 

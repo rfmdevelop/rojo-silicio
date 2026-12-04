@@ -2,24 +2,59 @@
 
 Cómo preparar el entorno, trabajar en el código y entregar un cambio. Para saber **qué archivos tocar** en cada tipo de cambio, ve a [GUIA_DESARROLLO.md](GUIA_DESARROLLO.md). Para saber **en qué estado está el proyecto**, ve a [ESTADO.md](ESTADO.md).
 
-## 1. Preparar el entorno
+## 1. Requisitos del equipo y puesta en marcha
 
-Necesitas Node.js 22 o superior (es la versión que usa el CI) y Git.
+### 1.1 Qué instalar antes de empezar
+
+| Herramienta | Versión | Para qué | Cómo comprobarla |
+| ----------- | ------- | -------- | ---------------- |
+| **Git** | Cualquier versión reciente | Clonar y traer cambios (`git clone`, `git pull`) | `git --version` |
+| **Node.js** (incluye **npm** y **npx**) | **22 o superior** (la que usa el CI y con la que se probó, 22.14). `node --test` con patrones de archivos exige Node 21 o más, según la documentación de Node; no se probó con una anterior | Servir el sitio (`npx serve`), correr las pruebas y el lint | `node -v` y `npm -v` |
+| **Navegador actual** | Chrome, Firefox, Edge o Safari recientes (solo Chrome está verificado, ver [ESTADO.md](ESTADO.md)) | Abrir la app | — |
+| **Acceso a Internet** | — | La primera vez que se corre `npx serve` (descarga el paquete), `npm install`, y para ver las imágenes de productos (Wikimedia) y las tipografías (Google Fonts) | — |
+
+Opcionales:
+
+- Un editor con soporte de ESLint (por ejemplo VS Code con la extensión ESLint). Los archivos de `.vscode/` están ignorados por Git.
+- La extensión **Live Server** de VS Code o `python3 -m http.server`, como alternativas a `npx serve`.
+- La CLI de GitHub (`gh`), solo para revisar los despliegues y activar Pages (ver [OPERACION.md](OPERACION.md)).
+
+**No** necesitas: una base de datos, Docker, un backend, un empaquetador ni variables de entorno. La app no tiene dependencias de ejecución ni paso de compilación.
+
+### 1.2 Acceso al repositorio
+
+El repositorio es `rfmdevelop/rojo-silicio` en GitHub. Hay dos formas de clonarlo:
+
+| Forma | Comando | Requiere |
+| ----- | ------- | -------- |
+| SSH | `git clone git@github.com:rfmdevelop/rojo-silicio.git` | Una clave SSH agregada a tu cuenta de GitHub |
+| HTTPS | `git clone https://github.com/rfmdevelop/rojo-silicio.git` | Un token de acceso personal o el gestor de credenciales de Git, si vas a subir cambios |
+
+Si el repositorio es público, clonarlo por HTTPS y traer cambios (`git pull`) no pide cuenta. Para **subir** cambios necesitas permiso de escritura en el repositorio o trabajar desde un *fork*.
+
+### 1.3 Levantar el proyecto en local
 
 ```bash
 git clone git@github.com:rfmdevelop/rojo-silicio.git
 cd rojo-silicio
-npm install     # solo trae ESLint; la app no tiene dependencias de ejecución
-npm start       # servidor estático (npx serve .), abre la dirección que muestre
+npm test        # opcional, comprueba que todo funciona; no necesita npm install
+npm start       # servidor estático (npx serve .); muestra la dirección, por defecto http://localhost:3000
 ```
 
-La app **no funciona con `file://`**: lee los datos con `fetch`. Cualquier servidor estático sirve.
+Para traer los cambios más recientes en un clon que ya tienes: `git pull origin main`. Si cambió `package.json` o `package-lock.json`, vuelve a correr `npm install`.
 
-| Comando | Para qué |
-| ------- | -------- |
-| `npm start` | Servir el sitio en local |
-| `npm test` | Todas las pruebas (`node --test`); no necesita `npm install` |
-| `npm run lint` | ESLint sobre `src` y `tests` |
+Notas:
+
+- `npm install` **solo es necesario para el lint** (instala ESLint y `globals`). Para servir el sitio y correr las pruebas no hace falta. La primera vez que corras `npm start`, `npx` puede preguntar si instala el paquete `serve`: responde que sí.
+- La app **no funciona abriendo `index.html` con `file://`**, porque lee los datos con `fetch`. Necesita un servidor estático.
+- Si el puerto 3000 está ocupado, `serve` elige otro y lo muestra en la consola.
+- Si ves «No pudimos cargar el catálogo», casi siempre es que abriste el archivo directo o que el servidor se sirve desde otra carpeta: debe servirse la **raíz** del proyecto.
+
+| Comando | Para qué | ¿Necesita `npm install`? |
+| ------- | -------- | ------------------------ |
+| `npm start` | Servir el sitio en local | No |
+| `npm test` | Todas las pruebas (`node --test`) | No |
+| `npm run lint` | ESLint sobre `src` y `tests` | **Sí** |
 
 Antes de entregar un cambio, corre **`npm test` y `npm run lint`**. El CI corre `npm ci`, `npm run lint` y `npm test`, y un fallo en cualquiera frena la publicación; conviene detectarlo antes en local.
 
