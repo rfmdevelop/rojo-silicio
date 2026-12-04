@@ -1,0 +1,31 @@
+/* Product tags (IDENTIDAD §5), stock indicator and chips. */
+.tag {
+  display: inline-block;
+  padding: 2px var(--space-3);
+  border-radius: var(--radius-pill);
+  font: 700 .75rem/1.5 var(--font-body);
+}
+.tag--sale { background: var(--solid-red); color: var(--on-solid); }
+.tag--new { background: var(--solid-green); color: var(--on-solid); }
+.tag--bestseller { background: var(--color-accent); color: var(--color-on-accent); }
+
+.stock { font-size: .875rem; font-weight: 500; }
+.stock--in { color: var(--pino-700); }
+.stock--low { color: var(--oro-700); }
+.stock--out { color: var(--nieve-600); }
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--touch-target);
+  padding: 0 var(--space-4);
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--nieve-300);
+  border-radius: var(--radius-pill);
+  font-size: .875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.chip:hover { border-color: var(--rojo-600); background: var(--rojo-50); }

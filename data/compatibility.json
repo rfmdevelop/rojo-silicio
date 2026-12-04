@@ -1,0 +1,93 @@
+[
+  {
+    "id": "cpu-socket",
+    "type": "equals",
+    "left": "cpu.socket",
+    "right": "motherboard.socket",
+    "message": "El procesador usa socket {left} y la placa madre es {right}."
+  },
+  {
+    "id": "ram-type",
+    "type": "equals",
+    "left": "ram.memoryType",
+    "right": "motherboard.memoryType",
+    "message": "La memoria es {left} y la placa madre solo admite {right}."
+  },
+  {
+    "id": "ram-capacity",
+    "type": "lte",
+    "left": "ram.totalGb",
+    "right": "motherboard.maxRamGb",
+    "message": "La memoria suma {left} GB y la placa madre admite hasta {right} GB."
+  },
+  {
+    "id": "ram-slots",
+    "type": "lte",
+    "left": "ram.modules",
+    "right": "motherboard.ramSlots",
+    "message": "El kit tiene {left} módulos y la placa madre solo tiene {right} ranuras."
+  },
+  {
+    "id": "motherboard-case",
+    "type": "includes",
+    "left": "case.supportedFormFactors",
+    "right": "motherboard.formFactor",
+    "message": "El gabinete no admite placas de formato {right}."
+  },
+  {
+    "id": "gpu-length",
+    "type": "lte",
+    "left": "gpu.lengthMm",
+    "right": "case.maxGpuLengthMm",
+    "message": "La tarjeta gráfica mide {left} mm y el gabinete admite hasta {right} mm."
+  },
+  {
+    "id": "psu-power",
+    "type": "power",
+    "left": "cpu.tdpW + gpu.tdpW + settings.power.basePowerW",
+    "right": "psu.watts",
+    "message": "El equipo necesita al menos {left} W (con margen de seguridad) y la fuente entrega {right} W."
+  },
+  {
+    "id": "psu-case",
+    "type": "includes",
+    "left": "case.psuFormFactors",
+    "right": "psu.formFactor",
+    "message": "El gabinete no admite fuentes de formato {right}."
+  },
+  {
+    "id": "storage-m2",
+    "type": "countLte",
+    "left": "storage[interface=NVMe]",
+    "right": "motherboard.m2Slots",
+    "message": "Elegiste {left} unidades M.2 y la placa madre tiene {right} ranuras M.2."
+  },
+  {
+    "id": "storage-sata",
+    "type": "countLte",
+    "left": "storage[interface=SATA]",
+    "right": "motherboard.sataPorts",
+    "message": "Elegiste {left} unidades SATA y la placa madre tiene {right} puertos SATA."
+  },
+  {
+    "id": "cooler-socket",
+    "type": "includes",
+    "left": "cooler.sockets",
+    "right": "cpu.socket",
+    "message": "La refrigeración no es compatible con el socket {right}."
+  },
+  {
+    "id": "cooler-tdp",
+    "type": "lte",
+    "left": "cpu.tdpW",
+    "right": "cooler.maxTdpW",
+    "message": "El procesador disipa {left} W y la refrigeración soporta hasta {right} W."
+  },
+  {
+    "id": "cooler-height",
+    "type": "lte",
+    "left": "cooler.heightMm",
+    "right": "case.maxCoolerHeightMm",
+    "message": "La refrigeración mide {left} mm de alto y el gabinete admite hasta {right} mm."
+  }
+]

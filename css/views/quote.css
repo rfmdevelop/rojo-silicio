@@ -1,0 +1,30 @@
+/* Quote (RF-26, PROTOTIPADO §7.5) */
+.quote-page { max-width: 860px; margin: 0 auto; }
+.quote-sheet { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-card); overflow: hidden; }
+.quote-sheet__head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-4); padding: var(--space-4) var(--space-6); background: var(--night); color: var(--on-night); }
+.quote-sheet__brand { margin: 0; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.quote-sheet__meta { text-align: right; }
+.quote-sheet__meta p { margin: 0; }
+.quote-sheet__meta h1 { margin: 0 0 var(--space-1); font-size: 1.25rem; }
+.quote-sheet__expired { margin-left: var(--space-2); padding: 1px var(--space-2); border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-on-accent); font-size: .8rem; }
+.quote-sheet__build { margin: var(--space-4) var(--space-6) var(--space-3); }
+.quote-sheet__table { width: calc(100% - 2 * var(--space-6)); margin: 0 var(--space-6); border-collapse: collapse; }
+.quote-sheet__table th, .quote-sheet__table td { padding: var(--space-2); text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-border); overflow-wrap: anywhere; }
+.quote-sheet__table thead th { background: var(--color-bg); font-size: .8125rem; }
+.quote-sheet__table .num { text-align: right; white-space: nowrap; }
+.quote-sheet__totals { margin: var(--space-4) var(--space-6) 0 auto; max-width: 320px; }
+.quote-sheet__totals div { display: flex; justify-content: space-between; padding: var(--space-1) 0; }
+.quote-sheet__totals dt, .quote-sheet__totals dd { margin: 0; }
+.quote-sheet__total { border-top: 2px solid var(--color-text); font-weight: 700; font-size: 1.125rem; }
+.quote-sheet__note { margin: var(--space-4) var(--space-6) var(--space-6); color: var(--color-text-muted); font-size: .875rem; }
+.quote-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-4); }
+@media (max-width: 640px) {
+  .quote-sheet__head { padding: var(--space-4); }
+  .quote-sheet__meta { text-align: left; }
+  .quote-sheet__table { width: 100%; margin: 0; font-size: .875rem; }
+  .quote-sheet__table thead th:nth-child(2), .quote-sheet__table thead th:nth-child(3), .quote-sheet__table thead th:nth-child(5) { font-size: .75rem; }
+  .quote-sheet__build, .quote-sheet__note { margin-inline: var(--space-4); }
+  .quote-sheet__totals { margin-inline: var(--space-4); }
+}
+.quote-sheet__meta h1 { color: inherit; }
+@media (min-width: 641px) { .quote-sheet__table tbody th { white-space: nowrap; } }

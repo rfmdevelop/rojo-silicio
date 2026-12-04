@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "currency": {
+    "code": "BOB",
+    "symbol": "Bs",
+    "locale": "es-BO",
+    "decimals": 2
+  },
+  "shipping": {
+    "flatCost": 35,
+    "freeFrom": 2000
+  },
+  "stock": {
+    "lowStockThreshold": 5
+  },
+  "power": {
+    "basePowerW": 75,
+    "marginPercent": 20
+  },
+  "budget": {
+    "warningPercent": 90
+  },
+  "quote": {
+    "prefix": "COT",
+    "validityDays": 7
+  },
+  "order": {
+    "prefix": "ORD"
+  },
+  "tags": {
+    "new": "Nuevo",
+    "sale": "Oferta",
+    "bestseller": "Más vendido"
+  },
+  "fallbackImage": "assets/img/fallback-product.svg"
+}

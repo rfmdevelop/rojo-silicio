@@ -1,0 +1,16 @@
+/* Printing a quote (RF-26, RUI-08): always the light theme, A4, only the sheet. */
+@page { size: A4; margin: 15mm; }
+:root, [data-theme="dark"] {
+  --color-bg: #fff; --color-surface: #fff; --color-border: #ccc;
+  --color-text: #000; --color-text-muted: #333;
+}
+.site-header, .site-footer, .bottom-nav, .breadcrumbs, .quote-actions, .banner, .swal2-container, #live-region { display: none !important; }
+html, body { background: #fff !important; color: #000 !important; }
+main { padding: 0 !important; }
+.quote-page { max-width: none; }
+.quote-sheet { border: 0; border-radius: 0; background: #fff; }
+.quote-sheet__head { background: #fff; color: #000; border-bottom: 2px solid #000; padding-inline: 0; }
+.quote-sheet__build, .quote-sheet__note, .quote-sheet__totals { margin-inline: 0; }
+.quote-sheet__table { width: 100%; margin: 0; }
+.quote-sheet__table thead th { background: #eee; }
+.quote-sheet__table tr { break-inside: avoid; }

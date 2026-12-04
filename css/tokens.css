@@ -1,0 +1,97 @@
+/* Design tokens from IDENTIDAD_VISUAL §10. */
+:root {
+  /* Rojo Nochebuena: primary */
+  --rojo-50: #FDF2F3;  --rojo-100: #FBE3E5; --rojo-200: #F6C4C9;
+  --rojo-300: #EE97A0; --rojo-400: #E2606E; --rojo-500: #D42F43;
+  --rojo-600: #C8102E; --rojo-700: #A50D26; --rojo-800: #850B20;
+  --rojo-900: #6B0B1C; --rojo-950: #3D0410;
+
+  /* Verde Pino: success / compatible */
+  --pino-50: #EFF7F2;  --pino-100: #D8EDE0; --pino-200: #B2DAC2;
+  --pino-300: #7FBF9A; --pino-400: #4C9F72; --pino-500: #2B8256;
+  --pino-600: #1E6A45; --pino-700: #175438; --pino-800: #13432E;
+  --pino-900: #0F3626; --pino-950: #071E15;
+
+  /* Oro Estrella: accent / warning */
+  --oro-50: #FFF9EB;  --oro-100: #FDF0C8; --oro-200: #FAE08D;
+  --oro-300: #F6CB52; --oro-400: #EFB42A; --oro-500: #D9A21B;
+  --oro-600: #B8820F; --oro-700: #926310; --oro-800: #784F14;
+  --oro-900: #654216; --oro-950: #3A2308;
+
+  /* Nieve y Carbon: warm neutrals */
+  --nieve-0: #FFFFFF;   --nieve-50: #FAF8F6;  --nieve-100: #F3F0EC;
+  --nieve-200: #E6E1DB; --nieve-300: #D2CBC3; --nieve-400: #A8A097;
+  --nieve-500: #7D756C; --nieve-600: #5E5750; --nieve-700: #47413C;
+  --nieve-800: #2F2B28; --nieve-900: #1E1B19; --nieve-950: #121010;
+
+  /* Semantic aliases */
+  --color-bg: var(--nieve-50);
+  --color-surface: var(--nieve-0);
+  --color-border: var(--nieve-200);
+  --color-text: var(--nieve-900);
+  --color-text-muted: var(--nieve-600);
+  --color-primary: var(--rojo-600);
+  --color-primary-hover: var(--rojo-700);
+  --color-primary-active: var(--rojo-800);
+  --color-on-primary: #FFFFFF;
+  /* Fixed colors: they do not change with the theme (accent, solid fills with white text, night band). */
+  --color-accent: #F6CB52;
+  --color-on-accent: #121010;
+  --solid-red: #C8102E;
+  --solid-red-strong: #A50D26;
+  --solid-green: #1E6A45;
+  --night: #3D0410;
+  --on-night: #FAF8F6;
+  --on-solid: #FFFFFF;
+  --color-success: var(--pino-600);
+  --color-warning: var(--oro-700);
+  --color-danger: var(--rojo-800);
+  --color-focus: var(--rojo-600);
+
+  /* Typography */
+  --font-display: "Bricolage Grotesque", "Segoe UI", sans-serif;
+  --font-body: "Figtree", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", Consolas, monospace;
+
+  /* Shape */
+  --radius-field: 6px;
+  --radius-card: 14px;
+  --radius-pill: 999px;
+  --shadow-card: 0 1px 2px rgb(18 16 16 / .06), 0 8px 24px rgb(18 16 16 / .06);
+  --shadow-cta: 0 6px 20px rgb(200 16 46 / .28);
+
+  /* Spacing scale (4 px base) */
+  --space-1: 4px;  --space-2: 8px;  --space-3: 12px; --space-4: 16px;
+  --space-6: 24px; --space-8: 32px; --space-12: 48px; --space-16: 64px;
+
+  /* Layout */
+  --content-max: 1280px;
+  --gutter: 16px;
+  --header-height: 56px;
+  --bottom-nav-height: 64px;
+  --touch-target: 44px;
+}
+
+@media (min-width: 641px)  { :root { --gutter: 24px; } }
+@media (min-width: 1024px) { :root { --gutter: 32px; --header-height: 64px; } }
+
+/* Dark mode (RF-OP-03): each scale is mirrored (50 <-> 950, 100 <-> 900, ...), so every token and every
+   component that uses the palette adapts. Screen only: printing always uses the light theme (RUI-08). */
+@media screen {
+  [data-theme="dark"] {
+    color-scheme: dark;
+    --rojo-50: #3D0410;  --rojo-100: #6B0B1C; --rojo-200: #850B20; --rojo-300: #A50D26; --rojo-400: #C8102E;
+    --rojo-500: #D42F43; --rojo-600: #E2606E; --rojo-700: #EE97A0; --rojo-800: #F6C4C9; --rojo-900: #FBE3E5; --rojo-950: #FDF2F3;
+    --pino-50: #071E15;  --pino-100: #0F3626; --pino-200: #13432E; --pino-300: #175438; --pino-400: #1E6A45;
+    --pino-500: #2B8256; --pino-600: #4C9F72; --pino-700: #7FBF9A; --pino-800: #B2DAC2; --pino-900: #D8EDE0; --pino-950: #EFF7F2;
+    --oro-50: #3A2308;   --oro-100: #654216;  --oro-200: #784F14;  --oro-300: #926310;  --oro-400: #B8820F;
+    --oro-500: #D9A21B;  --oro-600: #EFB42A;  --oro-700: #F6CB52;  --oro-800: #FAE08D; --oro-900: #FDF0C8; --oro-950: #FFF9EB;
+    --nieve-0: #1E1B19;  --nieve-50: #121010; --nieve-100: #2F2B28; --nieve-200: #47413C; --nieve-300: #5E5750;
+    --nieve-400: #7D756C; --nieve-500: #A8A097; --nieve-600: #D2CBC3; --nieve-700: #E6E1DB; --nieve-800: #F3F0EC;
+    --nieve-900: #FAF8F6; --nieve-950: #FFFFFF;
+    --color-text-muted: #A8A097;
+    --color-on-primary: #121010;
+    --color-focus: #F6CB52;
+    --shadow-card: 0 1px 2px rgb(0 0 0 / .4), 0 8px 24px rgb(0 0 0 / .35);
+  }
+}

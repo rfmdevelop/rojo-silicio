@@ -1,0 +1,69 @@
+[
+  {
+    "id": "cpu",
+    "name": "Procesador",
+    "step": 1,
+    "required": true,
+    "multiple": false
+  },
+  {
+    "id": "motherboard",
+    "name": "Placa madre",
+    "step": 2,
+    "required": true,
+    "multiple": false
+  },
+  {
+    "id": "ram",
+    "name": "Memoria RAM",
+    "step": 3,
+    "required": true,
+    "multiple": false
+  },
+  {
+    "id": "gpu",
+    "name": "Tarjeta gráfica",
+    "step": 4,
+    "required": true,
+    "multiple": false,
+    "optionalWhen": "cpu.integratedGraphics",
+    "note": "Opcional si el procesador tiene gráficos integrados."
+  },
+  {
+    "id": "storage",
+    "name": "Almacenamiento",
+    "step": 5,
+    "required": true,
+    "multiple": true
+  },
+  {
+    "id": "psu",
+    "name": "Fuente de poder",
+    "step": 6,
+    "required": true,
+    "multiple": false
+  },
+  {
+    "id": "case",
+    "name": "Gabinete",
+    "step": 7,
+    "required": true,
+    "multiple": false
+  },
+  {
+    "id": "cooler",
+    "name": "Refrigeración",
+    "step": 8,
+    "required": true,
+    "multiple": false,
+    "optionalWhen": "cpu.coolerIncluded",
+    "note": "Opcional si el procesador incluye cooler de fábrica."
+  },
+  {
+    "id": "peripherals",
+    "name": "Periféricos",
+    "step": null,
+    "required": false,
+    "multiple": true
+  }
+]

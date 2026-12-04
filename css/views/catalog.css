@@ -1,0 +1,43 @@
+.hero {
+  margin-bottom: var(--space-8);
+  padding: var(--space-8) var(--space-6);
+  min-height: 160px;
+  display: flex;
+  align-items: center;
+  background-color: var(--solid-red);
+  background-image: radial-gradient(circle, rgb(255 255 255 / .22) 1.2px, transparent 1.6px);
+  background-size: 24px 24px;
+  border-radius: var(--radius-card);
+  color: var(--on-solid);
+}
+.hero h1 { color: var(--color-accent); margin-bottom: var(--space-2); font-size: 1.75rem; }
+.hero p { max-width: 52ch; margin-bottom: var(--space-4); }
+@media (min-width: 1024px) {
+  .hero { min-height: 220px; padding: var(--space-12); }
+  .hero h1 { font-size: 3.5rem; line-height: 1.07; letter-spacing: -.02em; }
+}
+.btn--on-dark { background: #fff; color: var(--solid-red-strong); }
+.btn--on-dark:hover { background: #F3F0EC; }
+
+.catalog-layout { display: grid; gap: var(--space-6); align-items: start; }
+@media (min-width: 641px) { .catalog-layout { grid-template-columns: 240px minmax(0, 1fr); } }
+@media (min-width: 1024px) { .catalog-layout { grid-template-columns: 280px minmax(0, 1fr); } }
+
+.catalog-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-4); }
+.catalog-toolbar h2 { flex: 1 1 auto; margin: 0; }
+@media (min-width: 641px) { .catalog-toolbar__filters { display: none; } }
+
+.view-toggle { display: inline-flex; border: 1px solid var(--nieve-300); border-radius: var(--radius-pill); overflow: hidden; }
+.view-toggle .icon-button { border-radius: 0; }
+.view-toggle .icon-button[aria-pressed="true"] { background: var(--rojo-50); color: var(--rojo-700); }
+
+.catalog-count { margin: var(--space-2) 0; color: var(--color-text-muted); font-size: .875rem; }
+.active-filters { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin-bottom: var(--space-4); }
+.active-filters:empty { display: none; }
+.active-filters__label { font-size: .875rem; color: var(--color-text-muted); }
+
+.load-more { display: flex; justify-content: center; margin-top: var(--space-8); }
+.state-panel__hint { margin: var(--space-6) 0 var(--space-2); color: var(--color-text-muted); }
+.suggestions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2); }
+.state-panel .btn { margin-top: var(--space-2); }
+.skeleton--card { height: 380px; }

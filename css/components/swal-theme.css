@@ -1,0 +1,33 @@
+/* SweetAlert2 themed with the identity tokens (RUI-10). */
+.swal2-popup {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+}
+.swal2-title { font-family: var(--font-display); color: var(--color-text); }
+.swal2-html-container, .swal2-input-label, .swal2-validation-message { color: var(--color-text); }
+.swal2-input, .swal2-textarea { background: var(--color-surface); color: var(--color-text); border-color: var(--nieve-400); }
+.swal2-validation-message { background: var(--rojo-50); }
+
+.app-swal-confirm, .app-swal-cancel {
+  min-height: var(--touch-target);
+  padding: 0 var(--space-6);
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+}
+.app-swal-confirm { background: var(--color-primary) !important; color: var(--color-on-primary) !important; }
+.app-swal-cancel { background: transparent !important; color: var(--rojo-700) !important; border: 2px solid var(--rojo-600) !important; }
+
+/* Toasts: bottom-right on desktop, above the bottom navigation on mobile. */
+.swal2-container.swal2-bottom-end { padding-bottom: var(--space-4); }
+.app-toast { border-left: 6px solid var(--nieve-400); box-shadow: var(--shadow-card); }
+.app-toast--success { border-left-color: var(--pino-600); }
+.app-toast--warning { border-left-color: var(--oro-500); }
+.app-toast--error { border-left-color: var(--rojo-600); }
+.app-toast--info { border-left-color: var(--nieve-600); }
+.app-toast .swal2-title { font-family: var(--font-body); font-size: 1rem; font-weight: 500; }
+
+@media (max-width: 640px) {
+  .swal2-container.swal2-bottom-end { padding-bottom: calc(var(--bottom-nav-height) + var(--space-2)); }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "code": "BIENVENIDO10",
+    "description": "10 % de descuento en tu compra",
+    "type": "percent",
+    "value": 10,
+    "minSubtotal": 0,
+    "validFrom": "2026-01-01",
+    "validUntil": "2027-12-31"
+  },
+  {
+    "code": "ARMATUPC",
+    "description": "Bs 300 de descuento en compras desde Bs 8.000",
+    "type": "fixed",
+    "value": 300,
+    "minSubtotal": 8000,
+    "validFrom": "2026-06-01",
+    "validUntil": "2027-06-30"
+  },
+  {
+    "code": "GAMER15",
+    "description": "15 % de descuento en compras desde Bs 15.000",
+    "type": "percent",
+    "value": 15,
+    "minSubtotal": 15000,
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31"
+  },
+  {
+    "code": "BLACKFRIDAY",
+    "description": "20 % de descuento por Black Friday (vencido)",
+    "type": "percent",
+    "value": 20,
+    "minSubtotal": 0,
+    "validFrom": "2025-11-20",
+    "validUntil": "2025-11-30"
+  },
+  {
+    "code": "NAVIDAD2027",
+    "description": "12 % de descuento por Navidad (aún no vigente)",
+    "type": "percent",
+    "value": 12,
+    "minSubtotal": 0,
+    "validFrom": "2027-12-01",
+    "validUntil": "2027-12-31"
+  }
+]

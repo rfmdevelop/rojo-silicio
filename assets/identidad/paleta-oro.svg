@@ -1,0 +1,48 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='968' height='184' viewBox='0 0 968 184'>
+<rect width='968' height='184' fill='#FAF8F6'/>
+<text x='8' y='22' font-family='Bricolage Grotesque, Segoe UI, sans-serif' font-size='17' font-weight='700' fill='#121010'>Oro Estrella</text>
+<rect x='0' y='34' width='88' height='150' fill='#FFF9EB'/>
+<text x='10' y='62' font-family='JetBrains Mono, Consolas, monospace' font-size='15' font-weight='700' fill='#121010'>50</text>
+<text x='10' y='156' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#121010'>#FFF9EB</text>
+<text x='10' y='172' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#121010' opacity='.8'>18.1:1</text>
+<rect x='88' y='34' width='88' height='150' fill='#FDF0C8'/>
+<text x='98' y='62' font-family='JetBrains Mono, Consolas, monospace' font-size='15' font-weight='700' fill='#121010'>100</text>
+<text x='98' y='156' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#121010'>#FDF0C8</text>
+<text x='98' y='172' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#121010' opacity='.8'>16.7:1</text>
+<rect x='176' y='34' width='88' height='150' fill='#FAE08D'/>
+<text x='186' y='62' font-family='JetBrains Mono, Consolas, monospace' font-size='15' font-weight='700' fill='#121010'>200</text>
+<text x='186' y='156' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#121010'>#FAE08D</text>
+<text x='186' y='172' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#121010' opacity='.8'>14.6:1</text>
+<rect x='264' y='34' width='88' height='150' fill='#F6CB52'/>
+<text x='274' y='62' font-family='JetBrains Mono, Consolas, monospace' font-size='15' font-weight='700' fill='#121010'>300</text>
+<text x='274' y='156' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#121010'>#F6CB52</text>
+<text x='274' y='172' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#121010' opacity='.8'>12.3:1</text>
+<rect x='352' y='34' width='88' height='150' fill='#EFB42A'/>
+<text x='362' y='62' font-family='JetBrains Mono, Consolas, monospace' font-size='15' font-weight='700' fill='#121010'>400</text>
+<text x='362' y='156' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#121010'>#EFB42A</text>
+<text x='362' y='172' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#121010' opacity='.8'>10.1:1</text>
+<rect x='440' y='34' width='88' height='150' fill='#D9A21B'/>
+<text x='450' y='62' font-family='JetBrains Mono, Consolas, monospace' font-size='15' font-weight='700' fill='#121010'>500</text>
+<text x='450' y='156' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#121010'>#D9A21B</text>
+<text x='450' y='172' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#121010' opacity='.8'>8.2:1</text>
+<rect x='528' y='34' width='88' height='150' fill='#B8820F'/>
+<text x='538' y='62' font-family='JetBrains Mono, Consolas, monospace' font-size='15' font-weight='700' fill='#121010'>600</text>
+<text x='538' y='156' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#121010'>#B8820F</text>
+<text x='538' y='172' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#121010' opacity='.8'>5.6:1</text>
+<rect x='616' y='34' width='88' height='150' fill='#926310'/>
+<text x='626' y='62' font-family='JetBrains Mono, Consolas, monospace' font-size='15' font-weight='700' fill='#FFFFFF'>700</text>
+<text x='626' y='156' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#FFFFFF'>#926310</text>
+<text x='626' y='172' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#FFFFFF' opacity='.8'>5.2:1</text>
+<rect x='704' y='34' width='88' height='150' fill='#784F14'/>
+<text x='714' y='62' font-family='JetBrains Mono, Consolas, monospace' font-size='15' font-weight='700' fill='#FFFFFF'>800</text>
+<text x='714' y='156' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#FFFFFF'>#784F14</text>
+<text x='714' y='172' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#FFFFFF' opacity='.8'>7.2:1</text>
+<rect x='792' y='34' width='88' height='150' fill='#654216'/>
+<text x='802' y='62' font-family='JetBrains Mono, Consolas, monospace' font-size='15' font-weight='700' fill='#FFFFFF'>900</text>
+<text x='802' y='156' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#FFFFFF'>#654216</text>
+<text x='802' y='172' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#FFFFFF' opacity='.8'>9.0:1</text>
+<rect x='880' y='34' width='88' height='150' fill='#3A2308'/>
+<text x='890' y='62' font-family='JetBrains Mono, Consolas, monospace' font-size='15' font-weight='700' fill='#FFFFFF'>950</text>
+<text x='890' y='156' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#FFFFFF'>#3A2308</text>
+<text x='890' y='172' font-family='JetBrains Mono, Consolas, monospace' font-size='11' fill='#FFFFFF' opacity='.8'>14.7:1</text>
+</svg>

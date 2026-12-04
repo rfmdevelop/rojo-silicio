@@ -1,0 +1,43 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font: 400 1rem/1.5 var(--font-body);
+}
+
+h1, h2, h3 { font-family: var(--font-display); margin: 0 0 var(--space-4); color: var(--color-text); }
+h1 { font-size: 2.25rem; line-height: 1.22; font-weight: 800; }
+h2 { font-size: 1.625rem; line-height: 1.23; font-weight: 700; }
+h3 { font-size: 1.25rem; line-height: 1.4; font-weight: 700; }
+p { margin: 0 0 var(--space-4); }
+img { max-width: 100%; height: auto; }
+a { color: var(--rojo-700); }
+button, input, select, textarea { font: inherit; color: inherit; }
+
+/* Focus ring: 2 px with a 2 px gap (IDENTIDAD §6, RNF-03). */
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+/* The view heading receives programmatic focus on navigation; no ring needed. */
+h1:focus, main:focus { outline: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* One root per rendered view (see router.js): it adds no box of its own. */
+.view-root { display: contents; }

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "preset-gamer",
+    "name": "Gamer",
+    "description": "Para jugar en 1440p con altas tasas de cuadros.",
+    "components": {
+      "cpu": "cpu-002",
+      "motherboard": "mb-004",
+      "ram": "ram-001",
+      "gpu": "gpu-002",
+      "storage": [
+        "sto-001"
+      ],
+      "psu": "psu-001",
+      "case": "case-004",
+      "cooler": "cool-001"
+    }
+  },
+  {
+    "id": "preset-office",
+    "name": "Oficina",
+    "description": "Equipo económico para ofimática, navegación y videollamadas.",
+    "components": {
+      "cpu": "cpu-005",
+      "motherboard": "mb-002",
+      "ram": "ram-002",
+      "gpu": null,
+      "storage": [
+        "sto-003"
+      ],
+      "psu": "psu-002",
+      "case": "case-001",
+      "cooler": null
+    }
+  },
+  {
+    "id": "preset-design",
+    "name": "Diseño",
+    "description": "Estación de trabajo para edición de video, 3D y diseño gráfico.",
+    "components": {
+      "cpu": "cpu-004",
+      "motherboard": "mb-001",
+      "ram": "ram-003",
+      "gpu": "gpu-003",
+      "storage": [
+        "sto-002",
+        "sto-004"
+      ],
+      "psu": "psu-003",
+      "case": "case-003",
+      "cooler": "cool-003"
+    }
+  }
+]

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330">
+  <defs><pattern id="snow" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.2" fill="#E6E1DB"/></pattern></defs>
+  <rect width="720" height="330" fill="#FAF8F6"/><rect width="720" height="330" fill="url(#snow)"/>
+  <!-- card 1: oferta -->
+  <g transform="translate(24 24)" font-family="Bricolage Grotesque, Segoe UI, sans-serif">
+    <rect width="208" height="282" rx="14" fill="#FFFFFF" stroke="#E6E1DB"/>
+    <rect x="12" y="12" width="184" height="120" rx="10" fill="#F3F0EC"/>
+    <rect x="62" y="42" width="84" height="60" rx="8" fill="#2F2B28"/><rect x="74" y="54" width="60" height="36" rx="4" fill="#47413C"/>
+    <rect x="20" y="20" width="62" height="24" rx="12" fill="#C8102E"/><text x="51" y="37" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Oferta</text>
+    <text x="14" y="158" font-family="JetBrains Mono, monospace" font-size="10" fill="#5E5750">GPU · NVIDIA</text>
+    <text x="14" y="180" font-size="15" font-weight="700" fill="#121010">RTX 4070 Super 12GB</text>
+    <text x="14" y="212" font-family="JetBrains Mono, monospace" font-size="20" font-weight="700" fill="#A50D26">$11,499</text>
+    <text x="118" y="212" font-family="JetBrains Mono, monospace" font-size="12" fill="#7D756C" text-decoration="line-through">$12,999</text>
+    <text x="14" y="234" font-size="11" fill="#1E6A45">● En stock</text>
+    <rect x="14" y="244" width="180" height="30" rx="15" fill="#C8102E"/><text x="104" y="264" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Agregar</text>
+  </g>
+  <!-- card 2: nuevo -->
+  <g transform="translate(256 24)" font-family="Bricolage Grotesque, Segoe UI, sans-serif">
+    <rect width="208" height="282" rx="14" fill="#FFFFFF" stroke="#E6E1DB"/>
+    <rect x="12" y="12" width="184" height="120" rx="10" fill="#F3F0EC"/>
+    <rect x="74" y="42" width="60" height="60" rx="8" fill="#47413C"/><rect x="88" y="56" width="32" height="32" rx="4" fill="#A8A097"/>
+    <rect x="20" y="20" width="58" height="24" rx="12" fill="#1E6A45"/><text x="49" y="37" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Nuevo</text>
+    <text x="14" y="158" font-family="JetBrains Mono, monospace" font-size="10" fill="#5E5750">PROCESADOR · AMD</text>
+    <text x="14" y="180" font-size="15" font-weight="700" fill="#121010">Ryzen 7 7800X3D</text>
+    <text x="14" y="212" font-family="JetBrains Mono, monospace" font-size="20" font-weight="700" fill="#121010">$8,299</text>
+    <text x="14" y="234" font-size="11" fill="#926310">● Pocas unidades</text>
+    <rect x="14" y="244" width="180" height="30" rx="15" fill="#C8102E"/><text x="104" y="264" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Agregar</text>
+  </g>
+  <!-- card 3: más vendido -->
+  <g transform="translate(488 24)" font-family="Bricolage Grotesque, Segoe UI, sans-serif">
+    <rect width="208" height="282" rx="14" fill="#FFFFFF" stroke="#E6E1DB"/>
+    <rect x="12" y="12" width="184" height="120" rx="10" fill="#F3F0EC"/>
+    <rect x="44" y="64" width="120" height="22" rx="4" fill="#1E6A45"/><g fill="#F6CB52"><rect x="52" y="70" width="14" height="10"/><rect x="72" y="70" width="14" height="10"/><rect x="92" y="70" width="14" height="10"/><rect x="112" y="70" width="14" height="10"/></g>
+    <rect x="20" y="20" width="100" height="24" rx="12" fill="#F6CB52"/><text x="70" y="37" text-anchor="middle" font-size="12" font-weight="700" fill="#121010">★ Más vendido</text>
+    <text x="14" y="158" font-family="JetBrains Mono, monospace" font-size="10" fill="#5E5750">RAM · KINGSTON</text>
+    <text x="14" y="180" font-size="15" font-weight="700" fill="#121010">Fury 32GB DDR5 6000</text>
+    <text x="14" y="212" font-family="JetBrains Mono, monospace" font-size="20" font-weight="700" fill="#121010">$2,149</text>
+    <text x="14" y="234" font-size="11" fill="#7D756C">○ Agotado</text>
+    <rect x="14" y="244" width="180" height="30" rx="15" fill="#E6E1DB"/><text x="104" y="264" text-anchor="middle" font-size="13" font-weight="700" fill="#5E5750">Sin stock</text>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Rojo Silicio · Tienda de computadoras</title>
+  <meta name="description" content="Compra componentes y arma tu computadora personalizada con compatibilidad verificada.">
+  <script src="src/theme-init.js"></script>
+  <link rel="icon" href="assets/identidad/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="vendor/sweetalert2/sweetalert2.min.js" defer></script>
+  <script src="vendor/sortablejs/Sortable.min.js" defer></script>
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="#/catalogo" aria-label="Rojo Silicio, ir al catálogo">
+        <img src="assets/identidad/logo.svg" alt="Rojo Silicio" width="139" height="40">
+      </a>
+
+      <nav class="main-nav" aria-label="Principal">
+        <a href="#/catalogo" data-nav="catalog">Catálogo</a>
+        <a href="#/configurador" data-nav="configurator">Configurador</a>
+        <a href="#/comparar" data-nav="compare">Comparar</a>
+        <a href="#/pedidos" data-nav="orders">Pedidos</a>
+      </nav>
+
+      <form class="header-search" id="header-search" role="search">
+        <label class="sr-only" for="header-search-input">Buscar componentes</label>
+        <input id="header-search-input" name="q" type="search" placeholder="Buscar componentes…" autocomplete="off">
+        <button type="submit" class="icon-button" aria-label="Buscar"><span data-icon="search"></span></button>
+      </form>
+
+      <div class="header-actions">
+        <button type="button" class="icon-button" id="theme-toggle" aria-label="Activar modo oscuro"></button>
+        <a class="cart-link wish-link" href="#/deseos" data-nav="wishlist" aria-label="Lista de deseos">
+          <span data-icon="heart"></span>
+          <span class="cart-count" id="wish-count" hidden>0</span>
+        </a>
+        <a class="cart-link" href="#/carrito" data-nav="cart" aria-label="Carrito">
+          <span data-icon="shopping-cart"></span>
+          <span class="cart-count" id="cart-count" hidden>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <div class="skeleton-page" aria-busy="true">
+      <div class="skeleton skeleton--title"></div>
+      <div class="skeleton skeleton--block"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>Tienda simulada: no se procesan pagos reales.</p>
+      <p>© 2026 Rojo Silicio</p>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Navegación móvil">
+    <a href="#/catalogo" data-nav="catalog"><span data-icon="store"></span><span>Tienda</span></a>
+    <a href="#/configurador" data-nav="configurator"><span data-icon="cpu"></span><span>Armar</span></a>
+    <a href="#/comparar" data-nav="compare"><span data-icon="columns-3"></span><span>Comparar</span></a>
+    <a href="#/pedidos" data-nav="orders"><span data-icon="package"></span><span>Pedidos</span></a>
+    <a href="#/deseos" data-nav="wishlist"><span data-icon="heart"></span><span>Deseos</span></a>
+  </nav>
+
+  <div id="live-region" class="sr-only" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "tienda-computadoras-personalizadas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Static e-commerce SPA for custom PCs. Dependencies are for tests and lint only.",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "lint": "eslint src tests"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0"
+  }
+}
